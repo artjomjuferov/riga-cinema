@@ -1,0 +1,1017 @@
+<html lang="lv"><head>
+	<meta charset="utf-8">
+	<meta name="description" content="Kinoteātris">
+	<meta name="viewport" content="width=100, initial-scale=1, maximum-scale=1, minimum-scale=1">
+	<link rel="shortcut icon" type="image/x-icon" href="/favicon.png">
+	<title>Kino Bize </title>
+	<script>var sys_lang = "lv";</script>
+	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCOmhnjEoveISpk4eJA0KMXBeh94MOkEgU&amp;language=lv"></script><script src="/assets/vendor/jquery/jquery.min.js"></script><script src="/assets/vendor/jquery/jquery.mobile.min.js"></script><script src="/assets/vendor/jquery/jquery-ui.min.js"></script><script src="/assets/js/main.js?v=0.3667ss"></script><script src="/assets/js/shop.js?v=0.3667ss"></script><script src="/assets/js/form.js?v=0.3667ss"></script>
+	<link rel="stylesheet" type="text/css" href="/assets/css/main.css?v=0.3667ss">
+	<meta property="fb:app_id" content="1890629651746297">
+	<meta property="og:title" content="Kino Bize">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://www.kinobize.lv/lv/repertuars/viss-repertuars">
+	<meta property="og:image" content="http://www.kinobize.lv/assets/img/logo-bw.png">
+	<meta property="og:image:width" content="640">
+	<meta property="og:image:height" content="480">
+	<meta property="og:description" content="Kinoteātris">
+</head>
+<body class="repertoire">
+
+	<div class="popup-layer">
+		<div class="table">
+			<div class="table-row">
+				<div class="table-cell">
+				
+					<div class="popup-container custom-parameter">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a>
+							<p>Lūdzu norādiet izvēles parametrus.</p>
+							<a href="#" class="button ok nomargin buy">Labi, sapratu</a>
+						</div>
+					</div>
+				
+					<div class="popup-container cart-updated">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a>
+							<p>Grozs papildināts!<br> <span class="count" data-term-item="prece" data-term-items="preces"></span> </p>
+							<a href="#" class="button white continue">Turpināt iepirkties</a>
+							<a href="/lv/veikals/grozs" class="button buy">Apskatīt grozu</a>
+						</div>
+					</div>
+					
+					<div class="popup-container remove-item">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a>
+							<p>Izņemt preci no groza?</p>
+							<a href="#" class="button yes buy nomargin">Jā</a>
+							<a href="#" class="button no buy">Nē</a>
+						</div>
+					</div>
+					
+					<div class="popup-container max-quantity">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a>
+							<p>Maks. pieejamais skaits ir <span class="count"><span class="value">0</span></span></p>
+							<a href="#" class="button ok nomargin buy">Labi, sapratu</a>
+						</div>
+					</div>
+					
+					<div class="popup-container ticket-order">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a> 
+							<div class="form">
+							
+							</div>
+						</div>
+					</div>
+					
+					<div class="popup-container quantity-mismatch">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a> 
+							<p class="red">Kāds ir paspējis jau iegādāties produktu vai biļeti <br>un pieejamais skaits vairs nesakrīt ar Jūsu groza skaitu! </p>
+							<a href="/lv/veikals/grozs" class="button ok nomargin buy">Apskatīt grozu</a>
+						</div>
+					</div>
+					
+					<div class="popup-container trailer">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a> 
+							<div class="video-container">
+								<img src="/assets/img/news-slideshow-wrapper-large.jpg" alt="wrapper image">
+								<iframe width="100%" height="100%" src="" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" style="position:absolute; left:0; top:0; width:100%; height:100%;"></iframe>
+							</div>
+						</div>
+					</div>
+					
+					<div class="popup-container coupon">
+						<div class="inner">
+							<a href="#" class="close open"><div class="icon"><span class="line-horizontal"></span><span class="line-vertical"></span></div></a> 
+							<div class="table coupon">
+								<div class="table-row">
+									<div class="table-cell">
+										<input type="text" name="coupon" value="" placeholder="Kupona kods">
+									</div>
+									<div class="table-cell right">
+										<a href="#" class="buy coupon">Reģistrēt</a>
+									</div>
+								</div>
+							</div>
+							<div class="ticket-orderZZZ">
+								<div class="response form"></div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<header>
+		<div class="table">
+			<div class="table-row top">
+				<div class="table-cell">
+					<a href="/lv" class="logo"><img src="/assets/img/logo.svg" alt="logo"></a>
+					<span class="line"></span>
+					<a href="#" class="toggle-menu"><div class="icon-container"><span class="line-top"></span><span class="line-middle"></span><span class="line-bottom"></span></div></a>
+					<!--<a href="#" class="search"></a>-->
+					<a href="/lv/veikals/grozs" class="cart "><span class="count">0</span></a>
+				</div>
+			</div>
+			<div class="table-row middle">
+				<div class="table-cell middle">
+					<div class="button-container">
+							<a href="/lv/repertuars" class="toggle-schedule"><p>Repertuārs</p></a>				
+					</div>
+				</div>
+			</div>
+			<div class="table-row bottom">
+				<div class="table-cell">
+					<ul class="socials">
+						<li><a href="https://www.facebook.com/kinobize" class="fb" target="_blank"></a>
+						</li><li><a href="https://bsky.app/profile/kinobize.bsky.social" class="bs" target="_blank"></a>
+						</li><li><a href="https://www.instagram.com/kinobize/" class="ig" target="_blank"></a>
+						</li><li><a href="https://www.youtube.com/channel/UCldtCRWnyt5FZp8ze4Fi93Q" class="yt" target="_blank"></a>
+					</li></ul>
+				</div>
+			</div>
+		</div>
+	</header>
+	
+	<section>
+		<div class="menu-container">
+			<div class="table">
+				<div class="table-row">
+					<div class="table-cell first">
+						<ul class="menu-lang">
+							<li><a href="/en" class="lang">In English</a></li>						
+						</ul>
+						<ul class="menu-main">
+							<li class="childs"><a href="#" class="toggle-submenu"></a><a href="/lv/repertuars" class="active">Repertuārs</a><ul><li><a href="/lv/repertuars/viss-repertuars" class="active">Viss repertuārs</a></li><li><a href="/lv/repertuars/filmas" class="">Filmas</a></li><li><a href="/lv/repertuars/berniem" class="">Bērniem</a></li><li><a href="/lv/repertuars/60-gadiem" class="">60+ gadiem</a></li><li><a href="/lv/repertuars/klasikas-kino-vakari" class="">Klasikas kino vakari</a></li><li><a href="/lv/repertuars/drizuma" class="">Drīzumā</a></li><li><a href="/lv/repertuars/kino-skola" class="">Duanela kino skola</a></li><li><a href="/lv/repertuars/notikums" class="">Notikums</a></li></ul></li><li class="childs"><a href="#" class="toggle-submenu"></a><a href="/lv/programmas" class="">Programmas</a><ul><li><a href="/lv/programmas/duanela-kino-skola" class="">Duanela kino skola</a></li><li><a href="/lv/programmas/bernu-riti1" class="">Bērnu rīti</a></li><li><a href="/lv/programmas/klasikas-kino-vakari1" class="">Klasikas kino vakari</a></li><li><a href="/lv/programmas/rigas-pasaules-filmu-festivals" class="">Rīgas Pasaules filmu festivāls</a></li></ul></li><li class=""><a href="/lv/majas-kino" class="">Mājas kino</a></li><li class="childs"><a href="#" class="toggle-submenu"></a><a href="/lv/pecstundas" class="">Pēcstundas </a><ul><li><a href="/lv/pecstundas/kino-seansi-skoleniem" class="">Kino seansi skolēniem</a></li><li><a href="/lv/pecstundas/meistarklases-skoleniem" class="">Meistarklases skolēniem</a></li></ul></li><li class="childs"><a href="#" class="toggle-submenu"></a><a href="/lv/veikals" class="">Veikals</a><ul><li><a href="/lv/veikals/t-krekli" class="">T-krekli</a></li><li><a href="/lv/veikals/dzemperi" class="">Džemperi</a></li><li><a href="/lv/veikals/davanu-kartes" class="">Dāvanu kartes</a></li><li><a href="/lv/veikals/menesa-kartes" class="">Mēneša kartes</a></li><li><a href="/lv/veikals/draugu-kartes" class="">Draugu kartes</a></li><li><a href="/lv/veikals/majas-kino-kartes" class="">Mājas kino kartes</a></li><li><a href="/lv/veikals/piespraudes" class="">Piespraudes</a></li><li><a href="/lv/veikals/gramatas" class="">Grāmatas</a></li><li><a href="/lv/veikals/dvd-diski" class="">DVD diski</a></li></ul></li><li class="childs"><a href="#" class="toggle-submenu"></a><a href="/lv/piedavajumi" class="">Piedāvājumi</a><ul><li><a href="/lv/piedavajumi/telpu-noma" class="">Telpu noma</a></li><li><a href="https://europeanfilmchallenge.eu/en/" target="_blank" class="">Skatītāju konkurss</a></li><li><a href="/lv/piedavajumi" target="_blank" class="">Tulkošana un subtitri</a></li></ul></li><li class=""><a href="/lv/par-mums" class="">Par mums</a></li>					
+						</ul>
+						<ul class="menu-extra">
+							<li><a href="/lv/publikacijas" class="">Publikācijas</a></li><li><a href="/lv/kafejnica" class="">Kafejnīca</a></li><li><a href="/lv/noteikumi" class="">Noteikumi</a></li><li><a href="/lv/privatuma-politika" class="">Privātuma politika</a></li><li><a href="/lv/pirksanas-noteikumi" class="">Pirkšanas noteikumi</a></li>					
+						</ul>
+					</div>
+					<div class="table-cell second">
+						<div class="inner main">
+							<p class="key">Adrese</p>
+							<p class="value">Elizabetes iela 37-2, <br> Rīga, LV-1010, Latvija</p>
+							<p class="key">(Ieeja no pagalma)</p>
+							<span class="space"></span>
+							<p class="key">Darba laiks</p>
+							<p class="value">atvērts pusstundu <br> pirms pirmā seansa</p>
+							<span class="space"></span>
+							<p class="key">E-pasts</p>
+							<a class="value" href="mailto:kino@kinobize.lv">kino@kinobize.lv</a>
+						</div>
+						<span class="line-horizontal"></span>
+						<div class="inner">
+							<div class="form newsletters">
+								<input type="text" name="email" placeholder="Pieraksties jaunumiem" value="">
+								<a href="#" class="submit">OK</a>
+								<div class="response" data-nok="Lūdzu, ievadiet e-pasta adresi!"></div>
+							</div>
+						</div>
+						<span class="line-horizontal"></span>
+						<div class="inner">
+							<p class="key">Izstrādāts: <a href="http://medne.id.lv" target="_blank">Medne</a> &amp; <a href="http://www.rg85.lv" target="_blank">RG85</a>
+						</p></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="content-container">
+			
+		<div class="schedule-container list">
+			<div class="inline left">
+				<div class="header">
+					<div class="select-container links">
+						<div class="inner-container">
+							<input type="hidden" name="movie" value="">
+							<div class="choosed-val">Viss repertuārs</div>
+						</div>
+						<div class="values">
+							<ul><li><a href="/lv/repertuars/viss-repertuars" class="selected">Viss repertuārs</a></li><li><a href="/lv/repertuars/filmas" class="">Filmas</a></li><li><a href="/lv/repertuars/berniem" class="">Bērniem</a></li><li><a href="/lv/repertuars/60-gadiem" class="">60+ gadiem</a></li><li><a href="/lv/repertuars/klasikas-kino-vakari" class="">Klasikas kino vakari</a></li><li><a href="/lv/repertuars/drizuma" class="">Drīzumā</a></li><li><a href="/lv/repertuars/kino-skola" class="">Duanela kino skola</a></li><li><a href="/lv/repertuars/notikums" class="">Notikums</a></li></ul>
+						</div>
+					</div>
+					<a href="#" class="toggle-layout grid "></a>
+					<a href="#" class="toggle-layout list "></a>
+				</div>
+				<div class="schedule list">
+					<ul><li><p class="day">Šodien</p>
+							<div class="movie" data-image="/upload/repertoire/628/large/Still 2025-04-01 191159_1.1.7.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">21:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/dieva-suns/628" class="change-image"><p class="movie-title">Dieva suns</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3118" data-movie-id="628">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Rītdien</p>
+							<div class="movie" data-image="/upload/repertoire/660/large/Parkin-Costain_Flipbook_(c)Jonathan-Finch.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/notikums/freeride-film-festival/660" class="change-image"><p class="movie-title">Freeride Film Festival</p></a> <span class="pin special">Festivāls</span>
+									</div><div class="table-cell  right">
+										<p></p>
+									</div>
+								</div>
+							</div></li><li><p class="day">Ceturtdien, 27.11.</p>
+							<div class="movie" data-image="/upload/repertoire/665/large/SORRY, BABY Still (3).jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">21:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/piedod-maza/665" class="change-image"><p class="movie-title">Piedod, mazā</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3119" data-movie-id="665">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Piektdien, 28.11.</p>
+							<div class="movie" data-image="/upload/repertoire/616/large/ttt1.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">16:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/tikla-ttt-legendas-dzimsana/616" class="change-image"><p class="movie-title">Tīklā. TTT leģendas dzimšana</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3116" data-movie-id="616">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/668/large/SentimentalValue_KPD_2.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">18:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/sentimentala-vertiba/668" class="change-image"><p class="movie-title">Sentimentāla vērtība</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3120" data-movie-id="668">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/684/large/LEGS01_Photo by Logan White. Courtesy of A24.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/ja-varetu-es-tev-spertu/684" class="change-image"><p class="movie-title">Ja varētu, es tev spertu</p></a> <span class="pin blue">Pirmizrāde</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3108" data-movie-id="684">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Sestdien, 29.11.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3124" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">12:15</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3125" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/682/large/lyQ50McfIwu2QtgPw7bSgJB11se.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">13:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/navsika-no-veju-ielejas/682" class="change-image"><p class="movie-title">Navsika no Vēju ielejas</p></a> <span class="pin special">Hajao Mijadzaki</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3106" data-movie-id="682">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/674/large/3.png">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">16:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/notikums/edgara-rubena-albuma-shelterbelt-klausisanas/674" class="change-image"><p class="movie-title">Edgara Rubeņa albuma "Shelterbelt" klausīšanās</p></a> <span class="pin special">Mūzika</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3051" data-movie-id="674">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/616/large/ttt1.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">18:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/tikla-ttt-legendas-dzimsana/616" class="change-image"><p class="movie-title">Tīklā. TTT leģendas dzimšana</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3117" data-movie-id="616">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/684/large/LEGS01_Photo by Logan White. Courtesy of A24.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/ja-varetu-es-tev-spertu/684" class="change-image"><p class="movie-title">Ja varētu, es tev spertu</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3121" data-movie-id="684">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Svētdien, 30.11.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> <span class="pin special">Bērnu rīti</span>
+									</div><div class="table-cell  right">
+										<p></p>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/683/large/howls_126_c1081.0021.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">14:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/celojosa-pils/683" class="change-image"><p class="movie-title">Ceļojošā pils</p></a> <span class="pin special">Hajao Mijadzaki</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3107" data-movie-id="683">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/625/large/31leDdRw.jpeg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">16:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/tumszilais-evangelijs/625" class="change-image"><p class="movie-title">Tumšzilais evaņģēlijs</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3113" data-movie-id="625">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Pirmdien, 01.12.</p>
+							<div class="movie" data-image="/upload/repertoire/625/large/31leDdRw.jpeg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">17:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/filmas/tumszilais-evangelijs/625" class="change-image"><p class="movie-title">Tumšzilais evaņģēlijs</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3109" data-movie-id="625">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Trešdien, 03.12.</p>
+							<div class="movie" data-image="/upload/repertoire/657/large/maxresdefault (1).jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">18:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/kino-skola/edmunds-jansons-filmu-veidi-animacijas-kino/657" class="change-image"><p class="movie-title">Edmunds Jansons. FILMU VEIDI. ANIMĀCIJAS KINO</p></a> <span class="pin special">Lekcija</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="2979" data-movie-id="657">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/660/large/Parkin-Costain_Flipbook_(c)Jonathan-Finch.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/notikums/freeride-film-festival/660" class="change-image"><p class="movie-title">Freeride Film Festival</p></a> <span class="pin special">Festivāls</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3126" data-movie-id="660">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Piektdien, 05.12.</p>
+							<div class="movie" data-image="/upload/repertoire/679/large/feat-bird2.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/putns-ar-kristala-spalvam/679" class="change-image"><p class="movie-title">Putns ar kristāla spalvām</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3086" data-movie-id="679">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Sestdien, 06.12.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3129" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/680/large/Oct30_DEEP_RED_Rambaldi4AGFA.jpeg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/tumsi-sarkans/680" class="change-image"><p class="movie-title">Tumši sarkans</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3088" data-movie-id="680">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Svētdien, 07.12.</p>
+							<div class="movie" data-image="/upload/repertoire/669/large/ZKS_still4.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/liela-dzive/669" class="change-image"><p class="movie-title">Lielā dzīve</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3133" data-movie-id="669">Biļetes</a>
+									</div>
+								</div>
+							</div>
+							<div class="movie" data-image="/upload/repertoire/678/large/images-w1400.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/noputas/678" class="change-image"><p class="movie-title">Nopūtas</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3084" data-movie-id="678">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Pirmdien, 08.12.</p>
+							<div class="movie" data-image="/upload/repertoire/681/large/Tenebrae-1.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/tenebre/681" class="change-image"><p class="movie-title">Tenebre</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3090" data-movie-id="681">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Otrdien, 09.12.</p>
+							<div class="movie" data-image="/upload/repertoire/680/large/Oct30_DEEP_RED_Rambaldi4AGFA.jpeg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/tumsi-sarkans/680" class="change-image"><p class="movie-title">Tumši sarkans</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3089" data-movie-id="680">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Trešdien, 10.12.</p>
+							<div class="movie" data-image="/upload/repertoire/679/large/feat-bird2.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">21:20</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/putns-ar-kristala-spalvam/679" class="change-image"><p class="movie-title">Putns ar kristāla spalvām</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3087" data-movie-id="679">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Ceturtdien, 11.12.</p>
+							<div class="movie" data-image="/upload/repertoire/681/large/Tenebrae-1.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">21:20</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/tenebre/681" class="change-image"><p class="movie-title">Tenebre</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3091" data-movie-id="681">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Piektdien, 12.12.</p>
+							<div class="movie" data-image="/upload/repertoire/678/large/images-w1400.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">20:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/klasikas-kino-vakari/noputas/678" class="change-image"><p class="movie-title">Nopūtas</p></a> <span class="pin special">Dario Ardžento</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3085" data-movie-id="678">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Sestdien, 13.12.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3130" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Pirmdien, 15.12.</p>
+							<div class="movie" data-image="/upload/repertoire/658/large/thenewyorker_chronicle-of-a-summer.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">18:30</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/kino-skola/zane-balcus-filmu-veidi-dokumentalais-kino/658" class="change-image"><p class="movie-title">Zane Balčus. FILMU VEIDI. DOKUMENTĀLAIS KINO</p></a> <span class="pin special">Lekcija</span>
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="2980" data-movie-id="658">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Sestdien, 20.12.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3131" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Svētdien, 21.12.</p>
+							<div class="movie" data-image="/upload/repertoire/290/large/MV5BY2ZjNjRkNTQtY2M3Mi00NWRlLTlkYjEtN2M0YjhmOTNjYjUwXkEyXkFqcGdeQXVyNDUwMDExNTk@._V1_.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/kometa-nak/290" class="change-image"><p class="movie-title">Komēta nāk</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3134" data-movie-id="290">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Sestdien, 27.12.</p>
+							<div class="movie" data-image="/upload/repertoire/290/large/MV5BY2ZjNjRkNTQtY2M3Mi00NWRlLTlkYjEtN2M0YjhmOTNjYjUwXkEyXkFqcGdeQXVyNDUwMDExNTk@._V1_.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/kometa-nak/290" class="change-image"><p class="movie-title">Komēta nāk</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3135" data-movie-id="290">Biļetes</a>
+									</div>
+								</div>
+							</div></li><li><p class="day">Svētdien, 28.12.</p>
+							<div class="movie" data-image="/upload/repertoire/670/large/thumbnail.jpg">
+								<div class="table-row">
+									<div class="table-cell left">
+										<p class="clock">11:00</p>
+									</div><div class="table-cell middle">
+										<a href="/lv/repertuars/berniem/urga-jo-un-po/670" class="change-image"><p class="movie-title">Urga, Jo un Po</p></a> 
+									</div><div class="table-cell  right">
+										<a href="#" class="ticket" data-session-id="3132" data-movie-id="670">Biļetes</a>
+									</div>
+								</div>
+							</div></li></ul>
+				</div>
+				<div class="schedule grid repertoire">
+					<ul><li>
+				<a href="/lv/repertuars/filmas/dieva-suns/628">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/628/thumb/Still 2025-04-01 191159_1.1.7.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Dieva suns </p>
+					<p class="translate">Dog of God</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Šodien 21:30</p>
+						<a href="#" class="ticket" data-session-id="3118" data-movie-id="628">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/notikums/freeride-film-festival/660">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/660/thumb/Parkin-Costain_Flipbook_(c)Jonathan-Finch.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Festivāls</span>
+					</div>
+					<p class="title">Freeride Film Festival </p>
+					<p class="translate">Freeride Film Festival</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Rītdien 20:30</p>
+						<p></p>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Trešdien, 03.12. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3126" data-movie-id="660">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/filmas/piedod-maza/665">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/665/thumb/SORRY, BABY Still (3).jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Piedod, mazā </p>
+					<p class="translate">Sorry, Baby </p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Ceturtdien, 27.11. 21:30</p>
+						<a href="#" class="ticket" data-session-id="3119" data-movie-id="665">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/filmas/tikla-ttt-legendas-dzimsana/616">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/616/thumb/ttt1.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Tīklā. TTT leģendas dzimšana </p>
+					<p class="translate">Escape Net</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Piektdien, 28.11. 16:00</p>
+						<a href="#" class="ticket" data-session-id="3116" data-movie-id="616">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Sestdien, 29.11. 18:00</p>
+						<a href="#" class="ticket" data-session-id="3117" data-movie-id="616">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/filmas/sentimentala-vertiba/668">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/668/thumb/SentimentalValue_KPD_2.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Sentimentāla vērtība </p>
+					<p class="translate">Sentimental Value</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Piektdien, 28.11. 18:00</p>
+						<a href="#" class="ticket" data-session-id="3120" data-movie-id="668">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/filmas/ja-varetu-es-tev-spertu/684">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/684/thumb/LEGS01_Photo by Logan White. Courtesy of A24.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin blue">Pirmizrāde</span>
+					</div>
+					<p class="title">Ja varētu, es tev spertu </p>
+					<p class="translate"> If I had legs, I’d kick You</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Piektdien, 28.11. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3108" data-movie-id="684">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Sestdien, 29.11. 20:00</p>
+						<a href="#" class="ticket" data-session-id="3121" data-movie-id="684">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/berniem/urga-jo-un-po/670">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/670/thumb/thumbnail.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Urga, Jo un Po </p>
+					<p class="translate">Urga, Jo &amp; Po</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Sestdien, 29.11. 11:00</p>
+						<a href="#" class="ticket" data-session-id="3124" data-movie-id="670">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Sestdien, 29.11. 12:15</p>
+						<a href="#" class="ticket" data-session-id="3125" data-movie-id="670">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/navsika-no-veju-ielejas/682">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/682/thumb/lyQ50McfIwu2QtgPw7bSgJB11se.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Hajao Mijadzaki</span>
+					</div>
+					<p class="title">Navsika no Vēju ielejas </p>
+					<p class="translate">Nausicaä of the Valley of the Wind</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Sestdien, 29.11. 13:30</p>
+						<a href="#" class="ticket" data-session-id="3106" data-movie-id="682">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/notikums/edgara-rubena-albuma-shelterbelt-klausisanas/674">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/674/thumb/3.png');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Mūzika</span>
+					</div>
+					<p class="title">Edgara Rubeņa albuma "Shelterbelt" klausīšanās </p>
+					<p class="translate">Listening of the album "Shelterbelt" by Edgars Rubenis</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Sestdien, 29.11. 16:00</p>
+						<a href="#" class="ticket" data-session-id="3051" data-movie-id="674">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/celojosa-pils/683">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/683/thumb/howls_126_c1081.0021.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Hajao Mijadzaki</span>
+					</div>
+					<p class="title">Ceļojošā pils </p>
+					<p class="translate">Howl’s Moving Castle</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Svētdien, 30.11. 14:00</p>
+						<a href="#" class="ticket" data-session-id="3107" data-movie-id="683">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/filmas/tumszilais-evangelijs/625">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/625/thumb/31leDdRw.jpeg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Tumšzilais evaņģēlijs </p>
+					<p class="translate">Red Code Blue</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Svētdien, 30.11. 16:30</p>
+						<a href="#" class="ticket" data-session-id="3113" data-movie-id="625">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Pirmdien, 01.12. 17:00</p>
+						<a href="#" class="ticket" data-session-id="3109" data-movie-id="625">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/kino-skola/edmunds-jansons-filmu-veidi-animacijas-kino/657">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/657/thumb/maxresdefault (1).jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Lekcija</span>
+					</div>
+					<p class="title">Edmunds Jansons. FILMU VEIDI. ANIMĀCIJAS KINO </p>
+					<p class="translate">TYPES OF FILM: ANIMATION</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Trešdien, 03.12. 18:30</p>
+						<a href="#" class="ticket" data-session-id="2979" data-movie-id="657">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/putns-ar-kristala-spalvam/679">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/679/thumb/feat-bird2.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Dario Ardžento</span>
+					</div>
+					<p class="title">Putns ar kristāla spalvām </p>
+					<p class="translate">The Bird With the Crystal Plumage</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Piektdien, 05.12. 20:00</p>
+						<a href="#" class="ticket" data-session-id="3086" data-movie-id="679">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Trešdien, 10.12. 21:20</p>
+						<a href="#" class="ticket" data-session-id="3087" data-movie-id="679">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/tumsi-sarkans/680">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/680/thumb/Oct30_DEEP_RED_Rambaldi4AGFA.jpeg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Dario Ardžento</span>
+					</div>
+					<p class="title">Tumši sarkans </p>
+					<p class="translate">Deep red</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Sestdien, 06.12. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3088" data-movie-id="680">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Otrdien, 09.12. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3089" data-movie-id="680">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/berniem/liela-dzive/669">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/669/thumb/ZKS_still4.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Lielā dzīve </p>
+					<p class="translate">Living Large</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Svētdien, 07.12. 11:00</p>
+						<a href="#" class="ticket" data-session-id="3133" data-movie-id="669">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/noputas/678">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/678/thumb/images-w1400.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Dario Ardžento</span>
+					</div>
+					<p class="title">Nopūtas </p>
+					<p class="translate">Suspiria</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Svētdien, 07.12. 20:00</p>
+						<a href="#" class="ticket" data-session-id="3084" data-movie-id="678">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Piektdien, 12.12. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3085" data-movie-id="678">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/klasikas-kino-vakari/tenebre/681">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/681/thumb/Tenebrae-1.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Dario Ardžento</span>
+					</div>
+					<p class="title">Tenebre </p>
+					<p class="translate">Tenebrae</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Pirmdien, 08.12. 20:30</p>
+						<a href="#" class="ticket" data-session-id="3090" data-movie-id="681">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Ceturtdien, 11.12. 21:20</p>
+						<a href="#" class="ticket" data-session-id="3091" data-movie-id="681">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/kino-skola/zane-balcus-filmu-veidi-dokumentalais-kino/658">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/658/thumb/thenewyorker_chronicle-of-a-summer.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						<span class="pin special">Lekcija</span>
+					</div>
+					<p class="title">Zane Balčus. FILMU VEIDI. DOKUMENTĀLAIS KINO </p>
+					<p class="translate">TYPES OF FILM: DOCUMENTARY</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Pirmdien, 15.12. 18:30</p>
+						<a href="#" class="ticket" data-session-id="2980" data-movie-id="658">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li><li>
+				<a href="/lv/repertuars/berniem/kometa-nak/290">
+					<div class="image-container">
+						<div class="image" style="background-image:url('/upload/repertoire/290/thumb/MV5BY2ZjNjRkNTQtY2M3Mi00NWRlLTlkYjEtN2M0YjhmOTNjYjUwXkEyXkFqcGdeQXVyNDUwMDExNTk@._V1_.jpg');">
+							<img src="/assets/img/layout-16x9.jpg" alt="wrapper image">
+						</div>
+						
+					</div>
+					<p class="title">Komēta nāk </p>
+					<p class="translate">Comet in Moominland</p>
+				</a>
+				
+					<div class="parameters first">
+						<p>Svētdien, 21.12. 11:00</p>
+						<a href="#" class="ticket" data-session-id="3134" data-movie-id="290">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+					<div class="parameters second">
+						<p>Sestdien, 27.12. 11:00</p>
+						<a href="#" class="ticket" data-session-id="3135" data-movie-id="290">Biļetes</a>
+						<div class="clear"></div>
+					</div>
+			</li></ul>
+				</div>
+				
+			</div><div class="inline right">
+				<div class="inner" id="movie-image-container1" style="background-image:url('/upload/repertoire/628/large/Still 2025-04-01 191159_1.1.7.jpg');"></div>
+				<div class="inner" id="movie-image-container2" style="background-image:url('/upload/temporary/img2.jpeg');"></div>
+			</div>
+		</div>	
+		</div>
+	</section>
+	
+	
+	<ul class="menu-footer" style="display:none;">
+		<li><a href="/lv/repertuars" class="active">Repertuārs</a></li><li><a href="/lv/programmas" class="">Programmas</a></li><li><a href="/lv/majas-kino" class="">Mājas kino</a></li><li><a href="/lv/pecstundas" class="">Pēcstundas </a></li><li><a href="/lv/veikals" class="">Veikals</a></li><li><a href="/lv/piedavajumi" class="">Piedāvājumi</a></li><li><a href="/lv/par-mums" class="">Par mums</a></li>		
+	</ul>
+	
+	<footer>
+	<div class="inner">
+		<ul class="menu-footer"><li><a href="/lv/programmas">Programmas</a></li><li><a href="/lv/pecstundas">Pēcstundas</a></li><li><a href="/lv/programmas/duanela-kino-skola">Kino skola</a></li><li><a href="/lv/veikals">Veikals</a></li><li><a href="/lv/piedavajumi/telpu-noma">Telpu noma</a></li><li><a href="/lv/par-mums">Cenas</a></li></ul>
+		<div class="contacts">
+			<div class="inline center border">
+				<p class="key">Adrese</p>
+				<p class="value">Elizabetes iela 37-2, <br> Rīga, LV-1010, Latvija</p>
+				<p>(Ieeja no pagalma)</p>
+			</div><div class="inline center">
+				<p class="key">Kontakti</p>
+				<a class="value" href="tel:+37125662939">+371 25662939</a>
+				<a class="value" href="mailto:kino@kinobize.lv">kino@kinobize.lv</a>
+			</div><div class="inline center last-child">
+				<p class="key">Darba laiks</p>
+				<p class="value">atvērts pusstundu <br> pirms pirmā seansa</p>
+			</div>
+		</div>
+		<span class="line"></span>
+		<div class="copyright">
+			<div class="inline left ">
+				<a href="/lv/privatuma-politika">Privātuma politika</a>
+				<p>Izstrādāts: &nbsp;<a href="http://medne.id.lv" target="_blank">Medne</a> &amp; <a href="http://www.rg85.lv" target="_blank">RG85</a>
+			</p></div><div class="inline middle ">
+				<p class="copyright">© 2025 Kino Bize</p>
+			</div><div class="inline right ">
+				<a href="https://www.europa-cinemas.org/" target="_blank"><img src="/assets/img/logo-europa-cinemas.svg" alt="logo europa cinemas"></a>
+				<a href="https://www.vkkf.lv/" target="_blank"><img src="/assets/img/logo-valsts-kulturkapitala-fonds.svg" alt="logo valsts kultūrkapitāla fonds"></a>
+			</div>
+		</div>
+	</div>
+</footer>
+	
+	<div class="shedule-button-container">
+		<div class="inner">
+			<a href="/lv/repertuars" class="large"><p>Repertuārs</p></a>
+			<a href="/lv/repertuars" class="compact" style="display:none;"></a>
+		</div>
+	</div>
+	
+	<!-- Google tag (gtag.js) -->
+	<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-0Y4FGJ7HV0"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-0Y4FGJ7HV0');
+	</script>
+
+
+</body></html>
