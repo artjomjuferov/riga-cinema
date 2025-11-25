@@ -33,25 +33,21 @@ module Scrapers
             # Find the link to the event
             link = movie_div.css('a').first
             next unless link
+            href = link['href']
+            next unless href && href.include?('/event/')
             
-            movie_href = link['href']
-            next unless movie_href && movie_href.include?('/event/')
-            
-            # Extract movie title from the nested div structure
-            # The title is in the second div inside the padding-left div
-            title_divs = link.css('div[style*="padding-left"] div')
-            next if title_divs.length < 2
-            
-            # Get the inner HTML and split on <br> to get just the title
-            title_html = title_divs[1].inner_html
-            title = title_html.split('<br>').first.strip
+            # Extract title and time from the nested div structure
+            inner_divs = link.css('div[style*="padding-left"] div')
+            next if inner_divs.length < 2
+            time_text = inner_divs[0].text.strip
+            title = inner_divs[1].text.strip.split("\n").first.strip
             next if title.empty?
             
-            full_url = build_full_url(movie_href, BASE_URL)
+            full_url = build_full_url(href, BASE_URL)
             
-            # Avoid duplicates (same URL and date)
-            unless movies.any? { |m| m[:url] == full_url && m[:date] == date }
-              movies << { title: title, url: full_url, date: date }
+            # Avoid duplicates (same URL, date, and time)
+            unless movies.any? { |m| m[:url] == full_url && m[:date] == date && m[:time] == time_text }
+              movies << { title: title, url: full_url, date: date, time: time_text }
             end
           end
         end

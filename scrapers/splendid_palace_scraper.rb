@@ -30,17 +30,35 @@ module Scrapers
           
           # Find the link within the card - Splendid uses /lv/splendid-garden-kino/ pattern
           link = card.css('a').find { |a| a['href'] && a['href'].include?('/lv/splendid-garden-kino/') }
-          if link
-            href = link['href']
-            full_url = build_full_url(href, BASE_URL)
-          else
-            # If no direct link, skip
-            next
+          next unless link
+          href = link['href']
+          full_url = build_full_url(href, BASE_URL)
+
+          # Extract date and time from "Tuvākais seanss" span
+          date_span = card.css('span.title--secondary.title--emphasized').find { |s| s.text.strip.start_with?('Tuvākais seanss') }
+          date = nil
+          time = nil
+          if date_span
+            # The next sibling span contains the date and time, e.g., "25.11.2025 19:00"
+            sibling = date_span.next_element
+            if sibling
+              datetime_text = sibling.text.strip
+              # Capture date (DD.MM.) and time (HH:MM)
+              match = datetime_text.match(/(\d{2}\.\d{2}\.\d{4})\s+(\d{2}:\d{2})/)
+              if match
+                date = match[1][0,5] + "."# keep "DD.MM." format
+                time = match[2]
+              else
+                # Fallback: extract date only
+                date_match = datetime_text.match(/(\d{2}\.\d{2}\.\d{4})/)
+                date = date_match[1][0,5] + "." if date_match
+              end
+            end
           end
           
           # Avoid duplicates
-          unless movies.any? { |m| m[:url] == full_url }
-            movies << { title: title, url: full_url }
+          unless movies.any? { |m| m[:url] == full_url && m[:date] == date && m[:time] == time }
+            movies << { title: title, url: full_url, date: date, time: time }
           end
         end
       rescue => e

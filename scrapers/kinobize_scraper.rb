@@ -27,6 +27,10 @@ module Scrapers
           # Extract and format the date
           date_text = day_elem.text.strip
           formatted_date = format_date(date_text)
+
+          # Extract time if present (e.g., <p class="clock">21:30</p>)
+          time_elem = li.css('p.clock').first
+          time_text = time_elem ? time_elem.text.strip : nil
           
           # Find all movies within this <li>
           li.css('a.change-image').each do |link|
@@ -41,9 +45,9 @@ module Scrapers
             
             full_url = build_full_url(href, BASE_URL)
             
-            # Avoid duplicates (same title and date)
-            unless movies.any? { |m| m[:url] == full_url && m[:date] == formatted_date }
-              movies << { title: title, url: full_url, date: formatted_date }
+            # Avoid duplicates (same title, date, and time)
+            unless movies.any? { |m| m[:url] == full_url && m[:date] == formatted_date && m[:time] == time_text }
+              movies << { title: title, url: full_url, date: formatted_date, time: time_text }
             end
           end
         end
